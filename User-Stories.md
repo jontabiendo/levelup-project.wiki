@@ -75,19 +75,19 @@
 
 # Tasks
 
-# GET tasks
+## GET tasks
 
 * A logged in user can view tasks associated to their personal lists and lists of teams they are part of
 
-# POST tasks
+## POST tasks
 
 * A logged in user can create new tasks and add them to the list they are currently viewing
 
-# PUT tasks
+## PUT tasks
 
 * A logged in user can edit task descriptions and priority as well as mark tasks complete/incomplete to the list they are viewing
 
-# DELETE tasks
+## DELETE tasks
 
 * A logged in user can delete tasks from the list they are viewing if they own they list
 
