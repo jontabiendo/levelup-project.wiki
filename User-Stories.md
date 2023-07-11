@@ -40,7 +40,7 @@
 
 ## Get logged-in users list
 
-* A logged in user can their tracked personal and team to do lists
+* A logged in user can view their tracked personal and team to do lists
   * When on the `my-to-do-lists` page:
     * I want to see all my lists that I've created, or prompt me to make a new one if I don't have any
     * Clicking on each list opens up the list in a modal where I can edit and mark up the list
@@ -72,6 +72,24 @@
 ## DELETE list
 
 * A logged in user can delete only their own lists
+
+# Tasks
+
+# GET tasks
+
+* A logged in user can view tasks associated to their personal lists and lists of teams they are part of
+
+# POST tasks
+
+* A logged in user can create new tasks and add them to the list they are currently viewing
+
+# PUT tasks
+
+* A logged in user can edit task descriptions and priority as well as mark tasks complete/incomplete to the list they are viewing
+
+# DELETE tasks
+
+* A logged in user can delete tasks from the list they are viewing if they own they list
 
 # Teams
 
