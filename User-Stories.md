@@ -36,7 +36,7 @@
     * I can log out of my account and be redirected to a landing page.
       * So that I can easily log out to keep my information secure.
 
-#To-do-Lists
+# To-do-Lists
 
 ## Get logged-in users list
 
